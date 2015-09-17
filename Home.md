@@ -1,6 +1,6 @@
 RURUKISH FTW! :) <3
 
-**The Gang** :) 
+**The Dudes** :) 
 * Rubirosa Tiburcio AKA RU1 -- currently working as a firmware engineer / firmware integration lead. She loves to dance, to travel and to have lots of #FunVentures. 
 * Ruben Infante AKA RU2 
 * David Taylor AKA KI
